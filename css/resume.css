@@ -3,15 +3,14 @@
 .resume-intro { margin-bottom: var(--space-12); }
 .resume-title-row { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-8); margin-bottom: var(--space-6); }
 .resume-download { flex-shrink: 0; }
-.resume-identity { margin-bottom: var(--space-2); }
-.resume-contact { display: flex; gap: var(--space-3); flex-wrap: wrap; }
+.resume-contact { font-size: var(--text-xs); color: var(--text-muted); display: flex; gap: var(--space-3); flex-wrap: wrap; }
 .resume-section-label { font: 400 var(--text-xs)/var(--leading-normal) var(--font-mono); color: var(--text-muted); margin-bottom: var(--space-6); }
 .resume-company + .resume-company { margin-top: var(--space-12); }
 .resume-company__header { margin-bottom: var(--space-6); }
 .resume-company__header h2 { font-size: var(--text-lg); margin-bottom: var(--space-1); }
 .resume-company__header p { font-size: var(--text-xs); }
 .resume-role + .resume-role { margin-top: var(--space-8); }
-.resume-role__header, .resume-degree { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-6); }
+.resume-role__header { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-6); }
 .resume-role__header { margin-bottom: var(--space-3); }
 .resume-role__header h3 { font-size: var(--text-base); max-width: 75%; }
 .resume-date { font-size: var(--text-xs); color: var(--text-muted); white-space: nowrap; }
@@ -19,16 +18,17 @@
 .resume-bullets li { font-size: var(--text-xs); }
 .resume-bullets li + li { margin-top: var(--space-3); }
 .resume-bullets a { text-decoration-thickness: 1px; text-decoration-color: var(--text-muted); }
-.resume-education, .resume-interests { margin-top: var(--space-12); }
-.resume-school + .resume-school { margin-top: var(--space-8); }
-.resume-school h3 { font-size: var(--text-base); margin-bottom: var(--space-3); }
-.resume-honours { margin-top: var(--space-2); color: var(--text-muted); }
-.resume-activity { margin-top: var(--space-4); }
-.resume-activity strong { font-weight: 500; }
+/* Sections get a clearer break than companies do. */
+.resume-education, .resume-interests { margin-top: var(--space-16); }
+/* Education reuses the experience styles: school = company, degree = role, details = bullets. */
+.resume-school .resume-company__header { margin-bottom: var(--space-4); }
+.resume-school .resume-role:last-child .resume-role__header:last-child { margin-bottom: 0; }
+.resume-nowrap { white-space: nowrap; }
+.resume-interests p { font-size: var(--text-xs); }
 .site--resume a:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
 @media (max-width: 600px) {
   .resume-title-row { gap: var(--space-4); flex-wrap: wrap; }
-  .resume-role__header, .resume-degree { display: block; }
+  .resume-role__header { display: block; }
   .resume-role__header h3 { max-width: none; }
   .resume-date { margin-top: var(--space-2); }
   .resume-bullets { padding-left: 1.1em; }
