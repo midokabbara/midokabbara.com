@@ -66,3 +66,8 @@
 @media(prefers-reduced-motion:reduce) {
  [data-intro-sketches] .description-letter, [data-intro-sketches] .sketch-stage { transition:none; }
 }
+/* Whole row is clickable: the label link stretches over the row (connector button stays on top for sketches). */
+[data-intro-sketches] .tree-home__branch{position:relative}
+[data-intro-sketches] .section-link::after{content:'';position:absolute;inset:0;z-index:1}
+[data-intro-sketches] .trigger .branch{position:relative;z-index:2}
+[data-intro-sketches] .tree-home__branch:hover .tree-home__label{color:var(--text-muted)}
