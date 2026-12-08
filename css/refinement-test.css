@@ -1,0 +1,92 @@
+/* Refinement experiment. Only home, Build and Analytics opt in.
+   Artwork, drawing stages, animation implementations and global tokens are retained. */
+.refinement { --review-content: 880px; --review-frame: 1120px; }
+.refinement h1 { font-size: 26px; letter-spacing: -.02em; }
+.refinement .location { font-size: 12px; flex-wrap: wrap; margin-bottom: 24px; }
+.refinement .site-footer .text-sm { font-size: 12px; }
+.refinement .site-footer .container { margin-left: 40px; }
+.refinement .driver-tree { font-size: 12px; line-height: 22px; }
+/* HTML supplies the tree connectors; render each once. */
+.refinement .driver-tree__branch::before,
+.refinement .driver-tree__leaf::before { content: none; }
+.refinement .driver-tree__branch, .refinement .driver-tree__leaf { padding-left: 0; }
+.refinement .driver-tree__sub { padding-left: 0; margin-left: 16px; border-left: 0; }
+.refinement a:focus-visible { outline: 1px solid var(--text-muted); outline-offset: 3px; }
+
+/* Title, context and supporting facts each have a distinct role. */
+.refinement--build .portfolio__header { margin-bottom: 40px; }
+.refinement--build .portfolio__header h1 { margin-bottom: 8px; }
+.refinement--build .portfolio__header p { font-size: 14px; max-width: 64ch; }
+.refinement--build .portfolio__context { max-width: 70ch; margin-top: 48px; color: var(--text-muted); }
+.refinement--build .portfolio__context h2 { font-size: 13px; font-weight: 500; margin-bottom: 16px; color: var(--text); }
+.refinement--build .portfolio__context p { font-size: 12px; line-height: 1.7; margin-bottom: 12px; }
+.refinement--build .portfolio__employer { color: var(--text); }
+.refinement--build .grid { gap: 32px 28px; }
+/* Restore the original shaded caption and layered hover surfaces. */
+.refinement--build .card,
+.refinement--build .card::before,
+.refinement--build .card::after { background: var(--bg-subtle); border-radius: 4px; }
+.refinement--build .card__content { display: grid; grid-template-columns: minmax(0,1fr) auto; column-gap: 16px; padding: 18px; }
+.refinement--build .card__title { grid-column: 1 / -1; font-size: 18px; line-height: 1.3; margin: 0 0 5px; }
+.refinement--build .card__meta { grid-column: 1 / -1; font-size: 12px; line-height: 1.6; margin: 0 0 14px; }
+.refinement--build .card__metrics { flex-wrap: wrap; align-items: baseline; gap: 6px 16px; }
+.refinement .metric { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 4px; }
+.refinement .metric__value { font-family: var(--font-mono); font-size: 12px; font-weight: 400; line-height: 1.6; }
+.refinement .metric__label { font-size: 12px; line-height: 1.6; }
+.refinement--build .card__cta { align-self: start; font-size: 12px; line-height: 1.6; margin: 0; white-space: nowrap; }
+
+/* An article opening, followed by a predictable reading rhythm. */
+.refinement--case { --review-content: 560px; }
+.refinement--case .project { max-width: 100%; font-size: 14px; }
+.refinement--case .project__header { margin-bottom: 16px; }
+.refinement--case .project__title { font-size: 26px; margin-bottom: 12px; }
+.refinement--case .project__meta { font-size: 12px; flex-wrap: wrap; gap: 6px 12px; }
+.refinement--case .project__metrics { flex-direction: row; flex-wrap: wrap; background: var(--bg-subtle); border-radius: 4px; padding: 16px 18px; margin: 20px 0 32px; gap: 8px 24px; }
+.refinement--case .project-section + .project-section { margin-top: 36px; }
+.refinement--case .project__content h2 { font-size: 16px; line-height: 1.4; margin: 0 0 10px; }
+.refinement--case .project__content h3 { font-size: 15px; }
+.refinement--case .project__content p,
+.refinement--case .project__content ul,
+.refinement--case .project__content ol { font-size: 14px; line-height: 1.75; margin-bottom: 14px; }
+.refinement--case .project-section > :last-child { margin-bottom: 0; }
+.refinement--case .project__content .link { text-decoration-color: #aaa; text-underline-offset: 3px; }
+.refinement--case .project__content .link:hover,
+.refinement--case .project__content .link:focus-visible { text-decoration-color: currentColor; }
+.refinement--case .project-section--related { padding-top: 24px; border-top: 1px solid var(--border); }
+.refinement--case .project-section--related h2 { color: var(--text-muted); font-size: 13px; }
+.refinement--case .project-section--related ul { font-size: 12px; padding-left: 0; }
+.refinement--case .project-section--related li { list-style: none; margin-bottom: 8px; }
+
+@media (min-width: 901px) {
+  .refinement { --review-left: max(24px, calc((100vw - var(--review-frame)) / 2)); }
+  .refinement .driver-tree { left: var(--review-left); width: 200px; }
+  .refinement .site-main, .refinement .site-footer { margin-left: calc(var(--review-left) + 240px); margin-right: 24px; min-width: 0; }
+  .refinement .site-main .container, .refinement .site-footer .container { width: 100%; max-width: var(--review-content); padding-inline: 0; margin-inline: 0; }
+  /* The drawing remains 342 × 213.75px; only its caption changes. */
+  .refinement--build .card__image { aspect-ratio: auto; height: 213.75px; }
+  .refinement--build .card__image img { width: min(100%, 342px); margin-inline: auto; }
+}
+@media (max-width: 900px) {
+  .refinement .site-main .container, .refinement .site-footer .container { max-width: calc(var(--review-content) + 32px); margin-inline: auto; }
+}
+@media (max-width: 400px) {
+  .refinement--build .card__content { grid-template-columns: 1fr; }
+  .refinement--build .card__cta { margin-top: 12px; }
+}
+/* Homepage: identity, introduction, choices, contact. No new decoration. */
+@media (min-width: 481px) and (min-height: 513px) {
+  .refinement--home .tree-home { width: 460px; max-width: 460px; font-size: 15px; }
+  .refinement--home .tree-home__root { font-size: 20px; margin-bottom: 14px; }
+  .refinement--home .tree-home__about { max-width: 460px; font-size: 14px; line-height: 1.7; margin: 0 0 28px; }
+  .refinement--home .home-opening { display: block; color: var(--text); }
+  .refinement--home .home-reflection { display: block; margin-top: 12px; }
+  .refinement--home .tree-home__branches { gap: 0; }
+  .refinement--home .tree-home__branch { padding-block: 1px; line-height: 1.4; }
+  .refinement--home .trigger { min-width: 70px; }
+  .refinement--home .description { font-size: 13px; }
+  .refinement--home .tree-home__contact { font-size: 12px; margin-top: 28px; }
+  .refinement--home .sketch-stage { right: auto; width: 307.390625px; height: 84.390625px; }
+}
+@media (min-width: 481px) and (max-width: 768px) and (min-height: 513px) {
+  .refinement--home .tree-home { width: min(508px, 100%); max-width: 508px; padding: 24px; }
+}
