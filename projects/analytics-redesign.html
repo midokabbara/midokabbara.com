@@ -1,131 +1,102 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shopify Analytics Redesign | Mido Kabbara</title>
-  <meta name="description" content="redesigning shopify's merchant-facing analytics experience for flexible data exploration.">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shopify Analytics Redesign | Mido Kabbara</title>
+<meta content="redesigning shopify's merchant-facing analytics experience for flexible data exploration." name="description"/>
+<!-- Fonts -->
+<link href="../css/fonts.css" rel="stylesheet"/>
+<!-- Styles -->
+<link href="../css/reset.css" rel="stylesheet"/>
+<link href="../css/variables.css" rel="stylesheet"/>
+<link href="../css/layout.css" rel="stylesheet"/>
+<link href="../css/components.css" rel="stylesheet"/>
+<link href="../css/pages.css" rel="stylesheet"/>
+<link href="https://midokabbara.com/projects/analytics-redesign.html" rel="canonical"/>
+<link href="../styles/refinement.css" rel="stylesheet"/></head>
+<body>
+<div class="site">
+<!-- Persistent Left Panel - Driver Tree -->
+<nav aria-label="site map" class="driver-tree">
+<a class="driver-tree__root" href="../index.html">mido</a>
+<div class="driver-tree__branches">
+<div class="driver-tree__branch driver-tree__branch--active">
+<a href="../portfolio.html">├─ build</a>
+<div class="driver-tree__sub">
+<div class="driver-tree__leaf"><a href="self-serve-after-checkout.html">├─ self-serve</a></div>
+<div class="driver-tree__leaf driver-tree__leaf--active"><span>├─ analytics redesign</span></div>
+<div class="driver-tree__leaf"><a href="multi-store.html">├─ multi-store</a></div>
+<div class="driver-tree__leaf"><a href="the-drop.html">├─ the drop</a></div>
+<div class="driver-tree__leaf"><a href="pod-subscription.html">├─ t-shirt club</a></div>
+<div class="driver-tree__leaf"><a href="business-valuation.html">├─ business valuation</a></div>
+<div class="driver-tree__leaf"><a href="airline-turnaround.html">├─ airline turnaround</a></div>
+<div class="driver-tree__leaf"><a href="pin2-challenge.html">└─ pin2 challenge</a></div>
+</div>
+</div>
+<div class="driver-tree__branch">
+<a href="../writing.html">├─ think</a>
+</div>
+<div class="driver-tree__branch">
+<a href="../history.html">└─ path</a>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="site-main">
+<section class="section">
+<div class="container">
+<div class="location">
+<a class="location__back" href="../index.html">mido</a>
+<span class="location__sep">/</span>
+<a class="location__link" href="../portfolio.html">build</a>
+<span class="location__sep">/</span>
+<span class="location__current">analytics redesign</span>
+</div>
+<article class="project">
+<header class="project__header">
+<h1 class="project__title">analytics redesign</h1>
+<div class="project__meta"><span>shopify</span><span>2023–2025</span><span>merchant analytics</span></div>
+</header>
 
-  <!-- Fonts -->
-  <link href="../css/fonts.css" rel="stylesheet">
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="../css/reset.css">
-  <link rel="stylesheet" href="../css/variables.css">
-  <link rel="stylesheet" href="../css/layout.css">
-  <link rel="stylesheet" href="../css/components.css">
-  <link rel="stylesheet" href="../css/pages.css">
-  <link rel="canonical" href="https://midokabbara.com/projects/analytics-redesign.html">
-  <link rel="stylesheet" href="../css/refinement-test.css?v=4">
-</head>
-<body class="refinement refinement--case">
-  <div class="site">
-    <!-- Persistent Left Panel - Driver Tree -->
-    <nav class="driver-tree" aria-label="site map">
-      <a href="../index.html" class="driver-tree__root">mido</a>
-      <div class="driver-tree__branches">
-        <div class="driver-tree__branch driver-tree__branch--active">
-          <a href="../portfolio.html">├─ build</a>
-          <div class="driver-tree__sub">
-            <div class="driver-tree__leaf"><a href="self-serve-after-checkout.html">├─ self-serve</a></div>
-            <div class="driver-tree__leaf driver-tree__leaf--active"><span>├─ analytics redesign</span></div>
-            <div class="driver-tree__leaf"><a href="multi-store.html">├─ multi-store</a></div>
-            <div class="driver-tree__leaf"><a href="the-drop.html">├─ the drop</a></div>
-            <div class="driver-tree__leaf"><a href="pod-subscription.html">├─ t-shirt club</a></div>
-            <div class="driver-tree__leaf"><a href="business-valuation.html">├─ business valuation</a></div>
-            <div class="driver-tree__leaf"><a href="airline-turnaround.html">├─ airline turnaround</a></div>
-            <div class="driver-tree__leaf"><a href="pin2-challenge.html">└─ pin2 challenge</a></div>
-          </div>
-        </div>
-        <div class="driver-tree__branch">
-          <a href="../writing.html">├─ think</a>
-        </div>
-        <div class="driver-tree__branch">
-          <a href="../history.html">└─ path</a>
-        </div>
-      </div>
-    </nav>
-
-    <!-- Main Content -->
-    <main class="site-main">
-      <section class="section">
-        <div class="container">
-
-          <div class="location">
-            <a href="../index.html" class="location__back">mido</a>
-            <span class="location__sep">/</span>
-            <a href="../portfolio.html" class="location__link">build</a>
-            <span class="location__sep">/</span>
-            <span class="location__current">analytics redesign</span>
-          </div>
-
-          <article class="project">
-            <header class="project__header">
-              <h1 class="project__title">analytics redesign</h1>
-              <div class="project__meta"><span>shopify</span><span>2023–2025</span><span>merchant analytics</span></div>
-            </header>
-
-            <div class="project__metrics">
-              <div class="metric">
-                <span class="metric__value">all</span>
-                <span class="metric__label">merchants</span>
-              </div>
-              <div class="metric">
-                <span class="metric__value">flexible</span>
-                <span class="metric__label">exploration</span>
-              </div>
-            </div>
-
-            <div class="project__content">
-<section class="project-section">
+<div class="project__content">
+<h2>what i worked on</h2>
+<p>Led product for the merchant-facing analytics experience. We brought dashboards, reports and freeform exploration into <a class="link" href="https://www.shopify.com/blog/new-analytics">a consistent experience</a>, with useful templates as a starting point.</p>
+<p>Merchants could change an analysis using visual controls or by writing queries in ShopifyQL, combine data from different areas of their business, and add their own reports to a dashboard.</p>
+<h2>the outcome</h2>
+<p>Report engagement increased <strong>6% year over year</strong>, with <strong>13–20% of users</strong> combining metrics across data domains.</p>
+<p>The shared analytics foundation accelerated delivery of <a class="link" href="https://changelog.shopify.com/posts/multi-store-reporting-is-now-available-in-analytics">multi-store reporting</a>, <a class="link" href="https://changelog.shopify.com/posts/flexible-top-items-in-reports">ranking and comparison of top performers</a>, <a class="link" href="https://changelog.shopify.com/posts/annotations-bring-store-event-context-directly-to-your-analytics">annotations</a> and <a class="link" href="https://changelog.shopify.com/posts/compare-multiple-metrics-on-one-chart">multi-metric visualizations</a>.</p>
 <h2>the problem</h2>
 <p>
                 Shopify's analytics was rigid. Predefined reports, limited customization. Merchants couldn't explore their own questions easily.
               </p>
-              <p>
-                The underlying assumption was that analytics is a linear process. In reality, merchants need both opinionated out-of-the-box templates and flexible exploration—to drill down into performance, identify drivers, and answer questions as their analysis unfolds.
+<p>
+                The underlying assumption was that analytics is a linear process. In reality, merchants need both <strong>opinionated out-of-the-box templates and flexible exploration</strong>—to drill down into performance, identify drivers, and answer questions as their analysis unfolds.
               </p>
-</section>
-<section class="project-section">
 <h2>the approach</h2>
 <p>
                 Rather than focusing on more templated reports and features, we rethought the analytics system to enhance explorability and create a consistent platform for improving product velocity. Central objects and consistent patterns meant we could build faster and more consistently.
               </p>
+<div class="divider"></div><h2>connections</h2><ul class="text-sm"><li><a class="link" href="multi-store.html">multi-store reporting</a>, built on the same platform foundation</li><li><a class="link" href="../history.html#shopify-analytics">my work in analytics</a></li><li><a class="link" href="../tree.html">books and ideas</a></li></ul>
+</div>
+</article>
+</div>
 </section>
-<section class="project-section">
-<h2>what i worked on</h2>
-<p>Led product for the merchant-facing analytics experience. We brought dashboards, reports and freeform exploration into <a href="https://www.shopify.com/blog/new-analytics" class="link">a consistent experience</a>, with useful templates as a starting point.</p>
-<p>Merchants could change an analysis using visual controls or by writing queries in ShopifyQL, combine data from different areas of their business, and add their own reports to a dashboard.</p>
-</section>
-<section class="project-section">
-<h2>the outcome</h2>
-<p>Report engagement increased 6% year over year, with 13–20% of users combining metrics across data domains.</p>
-<p>The shared analytics foundation accelerated delivery of <a href="https://changelog.shopify.com/posts/multi-store-reporting-is-now-available-in-analytics" class="link">multi-store reporting</a>, <a href="https://changelog.shopify.com/posts/flexible-top-items-in-reports" class="link">ranking and comparison of top performers</a>, <a href="https://changelog.shopify.com/posts/annotations-bring-store-event-context-directly-to-your-analytics" class="link">annotations</a> and <a href="https://changelog.shopify.com/posts/compare-multiple-metrics-on-one-chart" class="link">multi-metric visualizations</a>.</p>
-</section>
-<section class="project-section project-section--related">
-<h2>connections</h2>
-<ul class="text-sm"><li><a href="multi-store.html" class="link">multi-store reporting</a>, built on the same platform foundation</li><li><a href="../history.html#shopify-analytics" class="link">my work in analytics</a></li><li><a href="../tree.html" class="link">books and ideas</a></li></ul>
-</section>
-            </div>
-          </article>
-        </div>
-      </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-      <div class="container">
-        <div class="divider"></div>
-        <p class="text-sm text-muted">
-          <a href="mailto:mkmido@gmail.com" class="link">mkmido@gmail.com</a>
-          · <a href="https://linkedin.com/in/midokabbara" class="link">linkedin</a>
-          · <a href="../resume.html" class="link">résumé</a>
-        </p>
-      </div>
-    </footer>
-  </div>
-
-  <script src="../js/scroll.js"></script>
-  <script src="../js/navigation.js"></script>
+</main>
+<!-- Footer -->
+<footer class="site-footer">
+<div class="container">
+<div class="divider"></div>
+<p class="text-sm text-muted">
+<a class="link" href="mailto:mkmido@gmail.com">mkmido@gmail.com</a>
+          · <a class="link" href="https://linkedin.com/in/midokabbara">linkedin</a>
+          · <a class="link" href="../resume.html">résumé</a>
+</p>
+</div>
+</footer>
+</div>
+<script src="../js/scroll.js"></script>
+<script src="../js/navigation.js"></script>
 </body>
 </html>

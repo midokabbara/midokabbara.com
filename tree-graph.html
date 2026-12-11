@@ -1,19 +1,17 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Work, Books &amp; Ideas: Graph | Mido Kabbara</title>
-  <meta name="description" content="a tree of selected work, books and ideas.">
-
-  <!-- Fonts -->
-  <link href="css/fonts.css" rel="stylesheet">
-
-  <!-- Styles -->
-  <link rel="stylesheet" href="css/reset.css">
-  <link rel="stylesheet" href="css/variables.css">
-
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Work, Books &amp; Ideas: Graph | Mido Kabbara</title>
+<meta content="a tree of selected work, books and ideas." name="description"/>
+<!-- Fonts -->
+<link href="css/fonts.css" rel="stylesheet"/>
+<!-- Styles -->
+<link href="css/reset.css" rel="stylesheet"/>
+<link href="css/variables.css" rel="stylesheet"/>
+<style>
     body {
       font-family: var(--font-mono);
       background: var(--bg);
@@ -323,114 +321,103 @@
       }
     }
   </style>
-  <link rel="canonical" href="https://midokabbara.com/tree.html">
-</head>
+<link href="https://midokabbara.com/tree.html" rel="canonical"/>
+<link href="styles/refinement.css" rel="stylesheet"/></head>
 <body>
-  <div class="tree-takeover">
-    <!-- Visual Graph -->
-    <div class="graph">
-      <!-- SVG Connection Lines - drawn dynamically -->
-      <svg class="graph__lines" preserveAspectRatio="none">
-        <!-- Lines will be drawn by JavaScript based on actual element positions -->
-      </svg>
-
-      <!-- Root Node -->
-      <div class="node node--root" data-id="root" data-children="build,think,path">
-        <a href="index.html">mido</a>
-      </div>
-
-      <!-- Branch: Build -->
-      <div class="node node--branch node--build" data-id="build" data-parent="root" data-children="analytics,multistore,drop,tshirt,pin2,due-diligence">
-        <a href="portfolio.html">build</a>
-      </div>
-
-      <!-- Branch: Think -->
-      <div class="node node--branch node--think" data-id="think" data-parent="root" data-children="bottlenecks">
-        <a href="writing.html">think</a>
-      </div>
-
-      <!-- Branch: Path -->
-      <div class="node node--branch node--path" data-id="path" data-parent="root" data-children="shopify-path,amazon-path,rotman,pwc-path,uoft">
-        <a href="history.html">path</a>
-      </div>
-
-      <!-- Build > Projects (flat, no company grouping) -->
-      <div class="node node--leaf node--analytics" data-id="analytics" data-parent="build">
-        <a href="projects/analytics-redesign.html">analytics redesign</a>
-      </div>
-      <div class="node node--leaf node--multistore" data-id="multistore" data-parent="build">
-        <a href="projects/multi-store.html">multi-store</a>
-      </div>
-      <div class="node node--leaf node--drop" data-id="drop" data-parent="build">
-        <a href="projects/the-drop.html">the drop</a>
-      </div>
-      <div class="node node--leaf node--tshirt" data-id="tshirt" data-parent="build">
-        <a href="projects/pod-subscription.html">t-shirt club</a>
-      </div>
-      <div class="node node--leaf node--pin2" data-id="pin2" data-parent="build">
-        <a href="projects/pin2-challenge.html">pin2 challenge</a>
-      </div>
-      <div class="node node--leaf node--due-diligence" data-id="due-diligence" data-parent="build">
-        <a href="history.html#pwc">acquisition diligence</a>
-      </div>
-
-      <!-- Think > Essays -->
-      <div class="node node--leaf node--bottlenecks" data-id="bottlenecks" data-parent="think">
-        <a href="writing/bottlenecks.html">bottlenecks</a>
-      </div>
-
-      <!-- Path > Entries -->
-      <div class="node node--leaf node--shopify-path" data-id="shopify-path" data-parent="path">shopify · 2022–</div>
-      <div class="node node--leaf node--amazon-path" data-id="amazon-path" data-parent="path">amazon · 2017–22</div>
-      <div class="node node--leaf node--rotman" data-id="rotman" data-parent="path">rotman · 2015–17</div>
-      <div class="node node--leaf node--pwc-path" data-id="pwc-path" data-parent="path">pwc · 2009–15</div>
-      <div class="node node--leaf node--uoft" data-id="uoft" data-parent="path">u of t · 2004–08</div>
-
-      <!-- Ambient book quotes -->
-      <div class="ambient-quotes">
-        <div class="ambient-quote">
+<div class="tree-takeover">
+<!-- Visual Graph -->
+<div class="graph">
+<!-- SVG Connection Lines - drawn dynamically -->
+<svg class="graph__lines" preserveaspectratio="none">
+<!-- Lines will be drawn by JavaScript based on actual element positions -->
+</svg>
+<!-- Root Node -->
+<div class="node node--root" data-children="build,think,path" data-id="root">
+<a href="index.html">mido</a>
+</div>
+<!-- Branch: Build -->
+<div class="node node--branch node--build" data-children="analytics,multistore,drop,tshirt,pin2,due-diligence" data-id="build" data-parent="root">
+<a href="portfolio.html">build</a>
+</div>
+<!-- Branch: Think -->
+<div class="node node--branch node--think" data-children="bottlenecks" data-id="think" data-parent="root">
+<a href="writing.html">think</a>
+</div>
+<!-- Branch: Path -->
+<div class="node node--branch node--path" data-children="shopify-path,amazon-path,rotman,pwc-path,uoft" data-id="path" data-parent="root">
+<a href="history.html">path</a>
+</div>
+<!-- Build > Projects (flat, no company grouping) -->
+<div class="node node--leaf node--analytics" data-id="analytics" data-parent="build">
+<a href="projects/analytics-redesign.html">analytics redesign</a>
+</div>
+<div class="node node--leaf node--multistore" data-id="multistore" data-parent="build">
+<a href="projects/multi-store.html">multi-store</a>
+</div>
+<div class="node node--leaf node--drop" data-id="drop" data-parent="build">
+<a href="projects/the-drop.html">the drop</a>
+</div>
+<div class="node node--leaf node--tshirt" data-id="tshirt" data-parent="build">
+<a href="projects/pod-subscription.html">t-shirt club</a>
+</div>
+<div class="node node--leaf node--pin2" data-id="pin2" data-parent="build">
+<a href="projects/pin2-challenge.html">pin2 challenge</a>
+</div>
+<div class="node node--leaf node--due-diligence" data-id="due-diligence" data-parent="build">
+<a href="history.html#pwc">acquisition diligence</a>
+</div>
+<!-- Think > Essays -->
+<div class="node node--leaf node--bottlenecks" data-id="bottlenecks" data-parent="think">
+<a href="writing/bottlenecks.html">bottlenecks</a>
+</div>
+<!-- Path > Entries -->
+<div class="node node--leaf node--shopify-path" data-id="shopify-path" data-parent="path">shopify · 2022–</div>
+<div class="node node--leaf node--amazon-path" data-id="amazon-path" data-parent="path">amazon · 2017–22</div>
+<div class="node node--leaf node--rotman" data-id="rotman" data-parent="path">rotman · 2015–17</div>
+<div class="node node--leaf node--pwc-path" data-id="pwc-path" data-parent="path">pwc · 2009–15</div>
+<div class="node node--leaf node--uoft" data-id="uoft" data-parent="path">u of t · 2004–08</div>
+<!-- Ambient book quotes -->
+<div class="ambient-quotes">
+<div class="ambient-quote">
           "Knowledge is subtractive, not additive—what we subtract, not what we add."
           <cite>— Taleb</cite>
-        </div>
-        <div class="ambient-quote">
+</div>
+<div class="ambient-quote">
           "Procrastination is the soul rebelling against entrapment."
           <cite>— Taleb</cite>
-        </div>
-        <div class="ambient-quote">
+</div>
+<div class="ambient-quote">
           "An erudite displays less than he knows; a consultant, the opposite."
           <cite>— Taleb</cite>
-        </div>
-        <div class="ambient-quote">
+</div>
+<div class="ambient-quote">
           "The imagination of the genius surpasses his intellect."
           <cite>— Taleb</cite>
-        </div>
-        <div class="ambient-quote">
+</div>
+<div class="ambient-quote">
           "It takes wisdom to accept that many things have a logic we do not understand."
           <cite>— Taleb</cite>
-        </div>
-      </div>
-    </div>
-
-    <!-- Narrative Footer -->
-    <footer class="narrative">
-      <div class="narrative__col">
-        <div class="narrative__title">why a tree?</div>
-        <p>driver trees force clarity. they make you articulate what matters and how it connects. most portfolios are lists. unordered, unconnected. a tree shows hierarchy and relationship.</p>
-      </div>
-      <div class="narrative__col">
-        <div class="narrative__title">decomposition</div>
-        <p>what's the outcome? what drives it? what drives those drivers? keep going until you hit something you can directly influence. this is how i approach every problem.</p>
-      </div>
-      <div class="narrative__col">
-        <div class="narrative__title">the root</div>
-        <p>the root is me. the branches are drivers: what i build, what i think, how i got here. every project, essay, and role is a leaf that ultimately contributes to the whole.</p>
-      </div>
-    </footer>
-
-    <a href="index.html" class="back-link">home</a>
-  </div>
-
-  <script>
+</div>
+</div>
+</div>
+<!-- Narrative Footer -->
+<footer class="narrative">
+<div class="narrative__col">
+<div class="narrative__title">why a tree?</div>
+<p>Driver trees force clarity. They make you articulate what matters and how it connects. Most portfolios are lists. Unordered, unconnected. A tree shows hierarchy and relationship.</p>
+</div>
+<div class="narrative__col">
+<div class="narrative__title">decomposition</div>
+<p>What's the outcome? What drives it? What drives those drivers? Keep going until you hit something you can directly influence. This is how i approach every problem.</p>
+</div>
+<div class="narrative__col">
+<div class="narrative__title">the root</div>
+<p>The root is me. The branches are drivers: what i build, what i think, how i got here. Every project, essay, and role is a leaf that ultimately contributes to the whole.</p>
+</div>
+</footer>
+<a class="back-link" href="index.html">home</a>
+</div>
+<script>
     document.addEventListener('DOMContentLoaded', () => {
       const svg = document.querySelector('.graph__lines');
       const nodes = document.querySelectorAll('.node');

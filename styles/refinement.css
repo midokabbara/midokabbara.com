@@ -1,0 +1,184 @@
+/* A single scale system over the original composition. Artwork and motion code are unchanged. */
+/* Shared optical roles. Reading copy, navigation and facts each have a stable scale. */
+:root {
+  --ref-copy:14px;
+  --ref-note:13px;
+  --ref-meta:12px;
+  --ref-nav:12px;
+  --ref-item:18px;
+  --ref-section:16px;
+  --ref-title:28px;
+  --ref-content:840px;
+  --ref-reading:68ch;
+}
+
+/* Center the visible composition, including in a narrow desktop preview pane. */
+@media (min-height:513px) {
+  .site--home .site-main--centered { width:100%; }
+  .site--home .tree-home { width:calc(100% - 48px); max-width:480px; padding:0; }
+  .site--home .tree-home__about { max-width:none; }
+  .site--home .menu-area { width:100%; }
+  .site--home .intro-stage { left:0; max-width:100%; }
+}
+/* A coherent desktop scale: the tree and native drawing areas grow together. */
+@media (min-width:600px) and (min-height:513px) {
+  .site--home .tree-home { font-size:16px; }
+  .site--home .tree-home__root { font-size:20px; }
+  .site--home .tree-home__about { font-size:14px; line-height:1.7; margin-top:8px; margin-bottom:24px; }
+  .site--home .tree-home__contact { font-size:12px; margin-top:24px; }
+  .site--home .intro-stage { top:-130px; }
+}
+@media (min-width:600px) and (min-height:640px) {
+  .site--home .intro-stage { top:-160px; width:275px; height:140px; }
+  .site--home .intro-stage[data-variant="drivers"] { width:400px; }
+}
+.tree-home__contact,
+.tree-home__contact a { color:#737373; }
+
+
+/* One page axis. The persistent tree keeps its own compact, readable column. */
+.site:not(.site--home) { font-size:var(--ref-copy); }
+.site:not(.site--home) .site-main,
+.site:not(.site--home) .site-footer { margin-left:224px; }
+.site:not(.site--home) .site-main > .section { padding-block:28px; }
+.site:not(.site--home) .site-main .container,
+.site:not(.site--home) .site-footer .container {
+  width:calc(100% - 80px); max-width:var(--ref-content);
+  margin-left:40px; margin-right:40px; padding-inline:0;
+}
+.site:not(.site--home) .container > h1,
+.portfolio__header h1,
+.project__title,
+.resume-title-row h1 { font-size:var(--ref-title); line-height:1.2; letter-spacing:-.025em; }
+.site:not(.site--home) .container > h1 { margin-bottom:8px; }
+.site:not(.site--home) .container > h1 + p { font-size:var(--ref-copy); line-height:1.7; }
+.site:not(.site--home) .text-sm { font-size:var(--ref-meta); }
+.site-footer { padding-top:24px; }
+.site-footer .divider { margin-block:24px; }
+.location { font-size:var(--ref-meta); line-height:1.6; margin-bottom:24px; flex-wrap:wrap; gap:4px 8px; }
+.driver-tree { top:52px; left:24px; max-width:184px; font-size:var(--ref-nav); line-height:1.7; color:#707070; }
+.driver-tree__root { display:block; margin-bottom:6px; }
+/* HTML supplies the connectors; do not draw a second copy over them. */
+.driver-tree .driver-tree__branch::before,
+.driver-tree .driver-tree__leaf::before { content:none; }
+.driver-tree__branch { padding-left:0; }
+.driver-tree__sub { margin-left:8px; padding-left:12px; }
+.driver-tree__leaf { padding-left:0; }
+.driver-tree__branch--active,
+.driver-tree__leaf--active { color:var(--text); }
+
+/* Build: employer context, project identity, then supporting facts. */
+.portfolio__header { margin-bottom:20px; }
+.portfolio__header > p { margin-top:8px; font-size:var(--ref-copy); line-height:1.7; }
+.portfolio__section-title { font-size:var(--ref-meta); margin-bottom:8px; letter-spacing:.08em; }
+.portfolio__scope { max-width:64ch; font-size:var(--ref-copy); line-height:1.7; margin-bottom:12px; }
+.portfolio__other { max-width:72ch; font-size:var(--ref-note); line-height:1.7; margin-top:16px; }
+.portfolio__section { margin-bottom:32px; }
+.portfolio__subsection { font-size:var(--ref-section); margin-top:28px; margin-bottom:16px; }
+.portfolio__section .grid {
+  grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));
+  column-gap:24px; row-gap:20px; align-items:stretch;
+}
+.card { min-width:0; display:flex; flex-direction:column; }
+.card__image { aspect-ratio:16 / 10; height:auto; max-height:220px; flex-shrink:0; }
+.card__image img { width:100%; height:100%; object-fit:contain; }
+.card__content { padding:16px; display:flex; flex-direction:column; flex:1; }
+.card__title { font-size:var(--ref-item); line-height:1.3; margin-bottom:6px; }
+.card__meta { font-size:var(--ref-meta); line-height:1.6; margin-bottom:8px; }
+.card__summary { font-size:var(--ref-note); line-height:1.7; color:var(--text-muted); margin:0; }
+.metric__value { font-size:var(--ref-section); line-height:1.25; }
+.metric__label { font-size:var(--ref-meta); line-height:1.6; }
+.card__cta { font-size:var(--ref-meta); margin-top:auto; padding-top:12px; color:#707070; }
+
+/* Cases and essays share a reading measure and a quiet section rhythm. */
+.project { font-size:var(--ref-copy); max-width:var(--ref-reading); }
+.project__title { margin-bottom:12px; }
+.project__header { margin-bottom:24px; }
+.project__meta { font-size:var(--ref-meta); flex-wrap:wrap; gap:4px 16px; }
+.project__metrics { padding:16px 20px; gap:32px; margin:0 0 28px; flex-direction:row; flex-wrap:wrap; }
+.project__content p,
+.project__content ul,
+.project__content ol { font-size:var(--ref-copy); line-height:1.75; }
+.project__content p { margin-bottom:14px; }
+.project__content ul,
+.project__content ol { padding-left:1.2em; margin-bottom:14px; }
+.project__content li { margin-bottom:6px; }
+.project__content h2 { font-size:var(--ref-section); line-height:1.35; margin-top:32px; margin-bottom:12px; }
+.project__content h3 { font-size:var(--ref-section); line-height:1.35; margin-top:24px; margin-bottom:10px; }
+.project__content > h2:first-child { margin-top:0; }
+.project__content strong { font-weight:500; }
+.project__content .text-sm { font-size:var(--ref-meta); }
+.project__content .lead { font-size:var(--ref-copy); line-height:1.75; }
+.project__content .formula { font-size:var(--ref-copy); padding:16px; margin-block:20px; }
+.project__content .divider { margin-block:32px; }
+
+/* Think and Path use the same reading roles as the detail pages. */
+.article-list { max-width:var(--ref-reading); }
+.article-preview { gap:8px; }
+.article-preview__title { font-size:var(--ref-item); line-height:1.35; }
+.article-preview__meta { font-size:var(--ref-meta); }
+.article-preview__excerpt { font-size:var(--ref-copy); line-height:1.75; max-width:none; }
+.timeline { max-width:var(--ref-reading); padding-left:20px; }
+.timeline__item { padding-bottom:32px; }
+.timeline__item::before { left:-20px; top:8px; }
+.timeline__date { display:block; font-size:var(--ref-meta); margin-bottom:6px; }
+.timeline__title { font-size:var(--ref-section); line-height:1.4; margin-bottom:4px; }
+.timeline__company { font-size:var(--ref-meta); margin-bottom:10px; }
+.timeline__description { font-size:var(--ref-copy); line-height:1.75; }
+
+/* The résumé uses the same copy size, with dates kept subordinate to each role. */
+@media screen {
+  .site.site--resume .site-main .container.resume-content { max-width:760px; }
+  .resume-title-row { align-items:baseline; flex-wrap:wrap; gap:12px 24px; margin-bottom:16px; }
+  .resume-contact,.resume-download,.resume-section-label,
+  .resume-company__header p,.resume-date { font-size:var(--ref-meta); }
+  .resume-intro { margin-bottom:28px; }
+  .resume-section-label { margin-bottom:16px; }
+  .resume-company__header h2 { font-size:var(--ref-item); line-height:1.35; margin-bottom:6px; }
+  .resume-company__header { margin-bottom:14px; }
+  .resume-company + .resume-company { margin-top:28px; }
+  .resume-role__header { flex-wrap:wrap; gap:6px 20px; margin-bottom:12px; }
+  .resume-role__header h3 { font-size:var(--ref-section); line-height:1.4; max-width:70%; }
+  .resume-role + .resume-role { margin-top:20px; }
+  .resume-bullets li,.resume-interests p { font-size:var(--ref-copy); line-height:1.75; }
+  .resume-bullets li + li { margin-top:6px; }
+}
+
+/* The full index stays a tree. Its dense labels and expanded prose have distinct scales. */
+.tree-takeover { --text-xs:13px; --text-base:16px; --text-xl:20px; --text-2xl:28px; }
+.tree-main .tree { line-height:1.85; }
+.tree-main { overflow-x:auto; padding-bottom:4px; }
+.tree-main .tree__root { font-size:14px; }
+.tree-takeover .narrative { max-width:1120px; font-size:var(--ref-copy); line-height:1.75; }
+.tree-takeover .narrative__col { font-size:var(--ref-copy); line-height:1.75; }
+.tree-takeover .narrative__col h3,
+.tree-takeover .narrative__title { font-size:var(--ref-meta); }
+.tree-takeover .quote-card { font-size:var(--ref-note); line-height:1.75; width:320px; padding:12px; }
+.tree-takeover .treasure-msg,
+.tree-takeover .metric-note { font-size:var(--ref-meta); }
+
+/* Reflow the same composition when the navigation column no longer fits. */
+@media (max-width:900px) {
+  .site:not(.site--home) .site-main,
+  .site:not(.site--home) .site-footer { margin-left:0; }
+  .site:not(.site--home) .site-main .container,
+  .site:not(.site--home) .site-footer .container { width:calc(100% - 48px); max-width:var(--ref-content); margin-inline:auto; padding-inline:0; }
+  .site:not(.site--home) .site-main > .section { padding-block:20px; }
+  .resume-role__header h3 { max-width:100%; }
+}
+@media (max-width:599px) {
+  :root { --ref-title:24px; --ref-item:17px; }
+  .site:not(.site--home) .site-main { padding-top:16px; }
+  .site:not(.site--home) .site-main .container,
+  .site:not(.site--home) .site-footer .container { width:calc(100% - 40px); }
+  .location { margin-bottom:20px; }
+  .card__content { padding:16px; }
+  .project__metrics { padding:14px 16px; gap:24px; }
+  .project__content h2 { margin-top:28px; }
+  .tree-takeover { --text-xs:12px; --text-base:15px; --text-xl:18px; --text-2xl:24px; }
+  .tree-takeover .quote-card { width:260px; }
+  .site--home .tree-home__root { font-size:18px; }
+  .site--home .tree-home { font-size:15px; }
+  .site--home .tree-home__about { font-size:13px; }
+  .site--home .tree-home__contact { font-size:11.5px; }
+}
